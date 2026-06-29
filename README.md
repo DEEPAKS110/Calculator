@@ -1,151 +1,62 @@
- 🧮 Simple Calculator
+# Simple Calculator
 
-A clean and responsive **Calculator Web Application** built using **HTML, CSS, and JavaScript**. This project performs basic arithmetic operations with a modern and user-friendly interface, making it an excellent project for beginners learning front-end web development.
-
----
-
- 📌 Project Overview 
-
-The **Simple Calculator** is a lightweight web application designed to perform everyday mathematical calculations. It features an intuitive layout, responsive design, and smooth user interaction. The application demonstrates the use of HTML for structure, CSS for styling, and JavaScript for implementing calculator functionality.
+A clean, responsive web-based calculator built with HTML, CSS, and JavaScript. This lightweight project demonstrates DOM manipulation, event handling, and responsive UI design for everyday arithmetic operations.
 
 ---
 
- ✨ Features
+## Features
 
-* ➕ Addition
-* ➖ Subtraction
-* ✖ Multiplication
-* ➗ Division
-* 📊 Percentage Calculation
-* 🔢 Decimal Number Support
-* 🗑 Clear Display
-* ⌫ Delete Last Digit
-* 📱 Responsive Design
-* 🎨 Modern User Interface
-* ⚡ Fast and Lightweight
+- Addition, Subtraction, Multiplication, Division
+- Percentage and Decimal support
+- Clear and Delete (last entry)
+- Responsive layout for mobile and desktop
+- Lightweight and accessible UI
 
 ---
 
- 🛠 Technologies Used
+## Technologies used
 
-* **HTML5** – Structure of the application
-* **CSS3** – Styling and responsive layout
-* **JavaScript (ES6)** – Calculator logic and operations
-
----
-
- 📂 Project Structure
-
-```text
-Calculator/
-│── index.html
-│── style.css
-│── script.js
-└── README.md
-```
+- HTML5
+- CSS3
+- JavaScript (ES6)
 
 ---
 
- 🚀 Getting Started
+## Quick start
 
- 1. Clone the Repository
+1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/calculator.git
+git clone https://github.com/DEEPAKS110/Calculator.git
+cd Calculator
 ```
 
- 2. Navigate to the Project Folder
+2. Open the project:
 
-```bash
-cd calculator
-```
-
- 3. Open the Project
-
-Simply open the **index.html** file in your preferred web browser.
-
-No additional installation or dependencies are required.
+Open `index.html` with your browser. No build steps or dependencies required.
 
 ---
 
- 💻 How to Use
+## How to use
 
-1. Enter numbers by clicking the calculator buttons.
-2. Select an arithmetic operator (+, −, ×, ÷, %).
-3. Continue entering the second number.
-4. Press the **=** button to display the result.
-5. Use **C** to clear the display.
-6. Use **DEL** to remove the last entered character.
+- Click number buttons to enter values.
+- Choose an operation (`+`, `-`, `×`, `÷`) and press `=` to compute.
+- Use `C` to clear and `DEL` to remove the last character.
 
 ---
 
- 📸 Preview
+## Contributing
 
-```text
- -------------------------
-|                     125 |
----------------------------
-| C | DEL | % | / |
-| 7 |  8  | 9 | * |
-| 4 |  5  | 6 | - |
-| 1 |  2  | 3 | + |
-|    0    | . | = |
----------------------------
-```
+Contributions welcome — fork the repo, create a branch, and open a pull request.
 
 ---
 
- 🎯 Learning Objectives
+## License
 
-This project helps you understand:
-
-* HTML page structure
-* CSS Grid Layout
-* Responsive Web Design
-* JavaScript DOM Manipulation
-* Event Handling
-* Functions
-* Basic Arithmetic Logic
-* User Interface Design
+No license specified for this repository. Add a LICENSE file if you want to permit reuse.
 
 ---
 
- 🔮 Future Enhancements
+## Author
 
-* 🌙 Dark/Light Theme Toggle
-* 🧮 Scientific Calculator Functions
-* ⌨ Keyboard Input Support
-* 📜 Calculation History
-* 📱 Progressive Web App (PWA)
-* 🔊 Button Sound Effects
-* 🎨 Multiple Color Themes
-* 💾 Save Calculation History
-
----
-
- 🤝 Contributing
-
-Contributions are welcome!
-
-If you would like to improve this project:
-
-1. Fork the repository.
-2. Create a new feature branch.
-3. Commit your changes.
-4. Push your branch.
-5. Open a Pull Request.
-
----
-
-
----
-
- 👨‍💻 Author
-
-**Deepak S**
-
-* Full Stack Developer
-* Passionate about Web Development, Java, and Artificial Intelligence
-* Focused on building practical, user-friendly applications for learning and real-world use.
-
-
+Deepak S
